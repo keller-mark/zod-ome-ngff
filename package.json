@@ -10,8 +10,10 @@
   ],
   "scripts": {
     "test": "vitest",
+    "test:zod4": "vitest --config vitest.zod4.config.ts",
     "coverage": "vitest run --coverage",
     "check": "tsc && publint",
+    "check:zod4": "tsc -p tsconfig.zod4.json",
     "build": "tsc && publint",
     "fmt": "deno fmt src test"
   },
@@ -36,6 +38,10 @@
       "types": "./dist/0.5.d.ts",
       "import": "./dist/0.5.js"
     },
+    "./0.6": {
+      "types": "./dist/0.6.d.ts",
+      "import": "./dist/0.6.js"
+    },
     "./latest": {
       "types": "./dist/latest.d.ts",
       "import": "./dist/latest.js"
@@ -55,12 +61,13 @@
     "glob": "^9.2.1",
     "json-schema-to-zod": "^0.6.3",
     "publint": "^0.1.10",
-    "typescript": "^4.9.5",
+    "typescript": "^5.9.3",
     "vitest": "^0.29.2",
-    "zod": "^3.21.0"
+    "zod": "^3.21.0",
+    "zod4": "npm:zod@^4"
   },
   "peerDependencies": {
-    "zod": "^3.0.0"
+    "zod": "^3.0.0 || ^4.0.0"
   },
   "packageManager": "pnpm@9.5.0",
   "engines": {

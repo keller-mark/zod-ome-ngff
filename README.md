@@ -5,9 +5,11 @@
 
 [zod](https://github.com/colinhacks/zod) schemas for
 [ome-ngff](https://github.com/ome/ngff). modules are generated
-from the NGFF JSON specification and manually refined, providing 
+from (or hand-written after) the NGFF JSON specification and manually refined, providing
 composable validators for working with NGFF
 metadata in JavaScript and TypeScript.
+
+Works with both zod 3 and zod 4 (`import { z } from "zod"`).
 
 ## install
 
@@ -19,7 +21,7 @@ pnpm install zod zod-ome-ngff
 
 ```typescript
 import { z } from "zod";
-import * as v04 from "zod-ome-ngff/v04";
+import * as v04 from "zod-ome-ngff/0.4";
 
 let Attrs = z.union([
   v04.StrictImageSchema,
@@ -59,33 +61,82 @@ if ("plate" in attrs) {
 }                     //^? StrictPlateSchema
 ```
 
+### v0.5 and later (Zarr v3)
+
+Starting with v0.5, the metadata lives under the `ome` key of the
+`attributes` in a group's `zarr.json`:
+
+```typescript
+import * as v06 from "zod-ome-ngff/0.6";
+
+let url = "https://example.com/image.ome.zarr";
+let { attributes } = await fetch(`${url}/zarr.json`).then((res) => res.json());
+
+let attrs = v06.ImageSchema.parse(attributes);
+let [multiscale] = attrs.ome.multiscales;
+multiscale.coordinateSystems; // RFC-5 coordinate systems (replace `axes`)
+multiscale.datasets[0].coordinateTransformations; // scale | identity | sequence
+multiscale.coordinateTransformations; // optional, any transformation type
+
+// Any OME-Zarr group (image, label, labels, plate, well, scene, bioformats2raw, series).
+// Every recognized key present under `ome` is validated and kept.
+let ome = v06.OmeZarrSchema.parse(attributes).ome;
+if (ome.scene) {
+  console.log(ome.scene.coordinateTransformations);
+}
+```
+
+v0.6 also exports the building blocks, e.g. `CoordinateSystemSchema`,
+`AxesSchema`, `CoordinateTransformationSchema` (any transformation, including
+nested ones), `NamedCoordinateTransformationSchema`,
+`SceneCoordinateTransformationSchema`, `SceneSchema`, `LabelsSchema`, and the
+`CoordinateTransformation` TypeScript type.
+
 ## sub-packages
 
-Validators are exported for `v0.1`, `v0.2`, `v0.3`, and `v0.4` schemas.
+Validators are exported for `v0.1`, `v0.2`, `v0.3`, `v0.4`, `v0.5`, and `v0.6` schemas.
 
 ```typescript
 import * as v01 from "zod-ome-ngff/0.1";
 import * as v02 from "zod-ome-ngff/0.2";
 import * as v03 from "zod-ome-ngff/0.3";
 import * as v04 from "zod-ome-ngff/0.4";
+import * as v05 from "zod-ome-ngff/0.5";
+import * as v06 from "zod-ome-ngff/0.6";
+import * as latest from "zod-ome-ngff/latest"; // currently v0.6
 
-import * as schemas from "zod-ome-ngff"; // latest
+// or, from the package root:
+// import { v01, v02, v03, v04, v05, v06, latest } from "zod-ome-ngff";
 ```
 
 ## development
 
-The contents of `src/` are automatically generated from the
-[NGFF JSON specification](https://github.com/ome/ngff) via:
+The spec test suites are git submodules: `0.1`-`0.5` track the branches of
+[ome/ngff](https://github.com/ome/ngff) and `0.6` tracks the `0.6` branch of
+[ome/ngff-spec](https://github.com/ome/ngff-spec).
 
 ```sh
-git module init
-git module update
+git submodule init
+git submodule update
 # or
 git submodule update --remote --merge # to update the submodule commit
 ```
 
+The contents of `src/0.1.ts`-`src/0.4.ts` were generated from the
+[NGFF JSON specification](https://github.com/ome/ngff) via the command below
+and then manually refined. `src/0.5.ts` and `src/0.6.ts` are hand-written.
+
 ```sh
 node scripts/generate-schemas.mjs latest # or 0.1, 0.2, 0.3, 0.4, latest
+```
+
+Run the tests and type-checks with zod 3 (default) and zod 4:
+
+```sh
+pnpm test
+pnpm check
+pnpm test:zod4 # resolves "zod" to zod 4 (snapshots are skipped)
+pnpm check:zod4
 ```
 
 ## changelogs
@@ -104,5 +155,6 @@ and update a PR that applies changesets and publishes new versions.
 
 ## related
 
-- [`ome/ngff`](https://github.com/ome/ngff) - offcial specification (JSON schemas)
+- [`ome/ngff`](https://github.com/ome/ngff) - official specification (JSON schemas), up to v0.5
+- [`ome/ngff-spec`](https://github.com/ome/ngff-spec) - official specification (JSON schemas), v0.6 and later
 - [`JaneliaSciComp/pydantic-ome-ngff`](https://github.com/JaneliaSciComp/pydantic-ome-ngff) - pydantic models for ngff (Python) 

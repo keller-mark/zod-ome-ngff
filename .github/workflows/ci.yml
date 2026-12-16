@@ -19,6 +19,7 @@ jobs:
         with:
           run_install: true
       - run: pnpm check
+      - run: pnpm check:zod4
 
   Tests:
     runs-on: ubuntu-latest
@@ -34,3 +35,4 @@ jobs:
           run_install: true
       - run: pnpm install
       - run: pnpm coverage
+      - run: pnpm test:zod4 --run

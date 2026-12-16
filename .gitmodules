@@ -18,3 +18,7 @@
 	path = 0.5
 	url = https://github.com/ome/ngff.git
 	branch = v0.5
+[submodule "0.6"]
+	path = 0.6
+	url = https://github.com/ome/ngff-spec.git
+	branch = 0.6

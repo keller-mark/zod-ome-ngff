@@ -1,0 +1,6695 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/duplicate_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "No duplicate axes allowed.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/duplicate_scale' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at most 1 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/empty_transformati…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_axes_count' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Missing space axes (expected 2-3 space axes, or at least 2 array axes).",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_axis_type' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Missing space axes (expected 2-3 space axes, or at least 2 array axes).",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_channels_c…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "number",
+    "path": [
+      "ome",
+      "omero",
+      "channels",
+      0,
+      "color"
+    ],
+    "message": "Expected string, received number"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_channels_w…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "omero",
+      "channels",
+      0,
+      "window",
+      "end"
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_multiscale…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input",
+      "path"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_multiscale…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_multiscale…' ('ImageSchema') 3`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output",
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_multiscale…' ('ImageSchema') 4`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "scale",
+      0
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_path' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "number",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "path"
+    ],
+    "message": "Expected string, received number"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/invalid_transforma…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "identity",
+      "sequence"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'identity' | 'sequence'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_axes_name' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes",
+      1,
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_coordinate…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_coordinate…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes",
+      1,
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_coordinate…' ('ImageSchema') 3`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_datasets' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_path' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "path"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_scale' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "identity",
+      "sequence"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'identity' | 'sequence'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_space_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Missing space axes (expected 2-3 space axes, or at least 2 array axes).",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/missing_transforma…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/no_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/no_datasets' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/no_multiscales' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "multiscales"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/one_space_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Missing space axes (expected 2-3 space axes, or at least 2 array axes).",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/too_many_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 5,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at most 5 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/image/too_many_space_axes' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Too many space axes.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateSystems",
+      0,
+      "axes"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/colors_duplicate' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "No duplicate color label-values allowed.",
+    "path": [
+      "ome",
+      "image-label",
+      "colors"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/colors_no_label_va…' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "image-label",
+      "colors",
+      0,
+      "label-value"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/colors_rgba_length' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 4,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 4 element(s)",
+    "path": [
+      "ome",
+      "image-label",
+      "colors",
+      0,
+      "rgba"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/colors_rgba_type' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 255,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be less than or equal to 255",
+    "path": [
+      "ome",
+      "image-label",
+      "colors",
+      0,
+      "rgba",
+      3
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/empty_colors' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "image-label",
+      "colors"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/empty_properties' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "image-label",
+      "properties"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/label/properties_no_labe…' ('LabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "image-label",
+      "properties",
+      0,
+      "label-value"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/acquisition_negati…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be greater than or equal to 0",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "starttime"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/acquisition_nonint…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "endtime"
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/acquisition_nonint…' ('PlateSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "starttime"
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/acquisition_zero_m…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": false,
+    "exact": false,
+    "message": "Number must be greater than 0",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "maximumfieldcount"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/duplicate_columns' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "No duplicate columns allowed.",
+    "path": [
+      "ome",
+      "plate",
+      "columns"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/duplicate_rows' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "No duplicate rows allowed.",
+    "path": [
+      "ome",
+      "plate",
+      "rows"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/duplicate_rows-2' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "No duplicate columns allowed.",
+    "path": [
+      "ome",
+      "plate",
+      "columns"
+    ]
+  },
+  {
+    "code": "custom",
+    "message": "No duplicate wells allowed.",
+    "path": [
+      "ome",
+      "plate",
+      "wells"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/empty_columns' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "plate",
+      "columns"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/empty_rows' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 1,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at least 1 element(s)",
+    "path": [
+      "ome",
+      "plate",
+      "rows"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/empty_wells' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [
+      "ome",
+      "plate",
+      "wells"
+    ],
+    "message": "Expected array, received object"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_acquisitio…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "id"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_column_name' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "columns",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_columns' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "columns"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_row_name' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "rows",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_rows' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "rows"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_well_colum…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "columnIndex"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_well_path' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "path"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_well_rowIn…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "rowIndex"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/missing_wells' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/negative_acquisiti…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be greater than or equal to 0",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "id"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/negative_endtime' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be greater than or equal to 0",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "endtime"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/non_alphanumeric_c…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "ome",
+      "plate",
+      "columns",
+      0,
+      "name"
+    ]
+  },
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "path"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/non_integer_acquis…' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "id"
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/non_integer_acquis…' ('PlateSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "maximumfieldcount"
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/well_1group' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "path"
+    ]
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "columnIndex"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/well_3groups' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "path"
+    ]
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "wells",
+      0,
+      "columnIndex"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/plate/zero_field_count' ('PlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": false,
+    "exact": false,
+    "message": "Number must be greater than 0",
+    "path": [
+      "ome",
+      "plate",
+      "field_count"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_bijection_fo…' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "forward",
+      "scale"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "inverse"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_bijection_in…' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "forward"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "inverse",
+      "scale"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_input_output…' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      1,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      2,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations",
+      3,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_missing_scene' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_missing_tran…' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene",
+      "coordinateTransformations"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/scene/scene_missing_vers…' ('SceneSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "scene"
+    ],
+    "message": "Required"
+  },
+  {
+    "expected": "'0.6' | '0.6rc0'",
+    "received": "undefined",
+    "code": "invalid_type",
+    "path": [
+      "ome",
+      "version"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_affine_no…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_affine_no…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_byDimensi…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "transformation"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "inputAxes"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "outputAxes"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "transformation"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "inputAxes"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "outputAxes"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_byDimensi…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "transformation"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "inputAxes",
+      0
+    ],
+    "message": "Expected number, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "outputAxes",
+      0
+    ],
+    "message": "Expected number, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "transformation"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "inputAxes",
+      0
+    ],
+    "message": "Expected number, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      1,
+      "outputAxes",
+      0
+    ],
+    "message": "Expected number, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_mapaxis' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "too_big",
+    "maximum": 5,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at most 5 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis"
+    ]
+  },
+  {
+    "code": "too_big",
+    "maximum": 4,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be less than or equal to 4",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis",
+      5
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_mapaxis2' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "too_small",
+    "minimum": 0,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be greater than or equal to 0",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis",
+      0
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_mapaxis3' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "too_big",
+    "maximum": 4,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be less than or equal to 4",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis",
+      3
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_mapaxis4' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "custom",
+    "message": "Each axis index must appear exactly once.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_mapaxis5' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "mapAxis"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Indices must be unique.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "createdOutputs"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 4,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be less than or equal to 4",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "createdOutputs",
+      0
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 3`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 3,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at most 3 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "createdOutputs"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 4`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "projectAxis requires at least one of droppedInputs or createdOutputs.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 5`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "Indices must be unique.",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "droppedInputs"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 6`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 4,
+    "type": "number",
+    "inclusive": true,
+    "exact": false,
+    "message": "Number must be less than or equal to 4",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "droppedInputs",
+      0
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_projectAx…' ('ImageSchema') 7`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "too_big",
+    "maximum": 3,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "Array must contain at most 3 element(s)",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "droppedInputs"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_rotation' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "number",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "rotation",
+      0
+    ],
+    "message": "Expected array, received number"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "number",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "rotation",
+      1
+    ],
+    "message": "Expected array, received number"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_rotation2' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_rotation3' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_scale_pat…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "scale"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/bad_translate…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "translation"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "translation"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'translation'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "translation"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'translation'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 3`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "translation"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'translation'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 4`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 5`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "translation"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'translation'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/transforms/multiscales_t…' ('ImageSchema') 6`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "string",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Expected object, received string"
+  },
+  {
+    "code": "invalid_union_discriminator",
+    "options": [
+      "scale",
+      "translation"
+    ],
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "datasets",
+      0,
+      "coordinateTransformations",
+      0,
+      "transformations",
+      0,
+      "type"
+    ],
+    "message": "Invalid discriminator value. Expected 'scale' | 'translation'"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "input"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "multiscales",
+      0,
+      "coordinateTransformations",
+      0,
+      "output"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/duplicate_images' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/empty_images' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/forbidden_path_1' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "The path must not consist only of periods or start with the reserved prefix __",
+    "path": [
+      "ome",
+      "well",
+      "images",
+      0,
+      "path"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/forbidden_path_2' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "The path must not consist only of periods or start with the reserved prefix __",
+    "path": [
+      "ome",
+      "well",
+      "images",
+      0,
+      "path"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/forbidden_path_3' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "custom",
+    "message": "The path must not consist only of periods or start with the reserved prefix __",
+    "path": [
+      "ome",
+      "well",
+      "images",
+      0,
+      "path"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/forbidden_path_4' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "ome",
+      "well",
+      "images",
+      0,
+      "path"
+    ]
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/invalid/well/non_integer_acquisi…' ('WellSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "object",
+    "received": "undefined",
+    "path": [
+      "ome"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/custom_type_axes' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "angle",
+                  "type": "custom",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "0",
+            },
+          ],
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/invalid_axis_units' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micron",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    0.13,
+                    0.13,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "0",
+            },
+          ],
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/mismatch_axes_units' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "t",
+                  "type": "time",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    0.13,
+                    0.13,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "0",
+            },
+          ],
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/missing_name' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "path/to/0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "path/to/0",
+            },
+          ],
+          "metadata": {
+            "args": [
+              "true",
+              "false",
+            ],
+            "kwargs": {
+              "multichannel": true,
+            },
+            "method": "skimage.transform.pyramid_gaussian",
+            "version": "0.16.1",
+          },
+          "type": "gaussian",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/multiscales_transfor…' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "output",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "output": {
+                "name": "output",
+              },
+              "transformations": [
+                {
+                  "rotation": [
+                    [
+                      1,
+                      0,
+                      0,
+                    ],
+                    [
+                      0,
+                      1,
+                      0,
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                    ],
+                  ],
+                  "type": "rotation",
+                },
+                {
+                  "translation": [
+                    5,
+                    10,
+                    15,
+                  ],
+                  "type": "translation",
+                },
+                {
+                  "affine": [
+                    [
+                      1,
+                      0,
+                      0,
+                      0,
+                    ],
+                    [
+                      0,
+                      1,
+                      0,
+                      0,
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                    ],
+                  ],
+                  "type": "affine",
+                },
+                {
+                  "scale": [
+                    2,
+                    2,
+                    2,
+                  ],
+                  "type": "scale",
+                },
+                {
+                  "mapAxis": [
+                    2,
+                    1,
+                    0,
+                  ],
+                  "type": "mapAxis",
+                },
+                {
+                  "name": "transform-name",
+                  "transformations": [
+                    {
+                      "inputAxes": [
+                        0,
+                      ],
+                      "outputAxes": [
+                        0,
+                      ],
+                      "transformation": {
+                        "scale": [
+                          2,
+                        ],
+                        "type": "scale",
+                      },
+                    },
+                    {
+                      "inputAxes": [
+                        1,
+                      ],
+                      "outputAxes": [
+                        1,
+                      ],
+                      "transformation": {
+                        "translation": [
+                          -10,
+                        ],
+                        "type": "translation",
+                      },
+                    },
+                  ],
+                  "type": "byDimension",
+                },
+              ],
+              "type": "sequence",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        30,
+                        20,
+                        10,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/multiscales_transfor…' ('ImageSchema') 2`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "output",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "output": {
+                "name": "output",
+              },
+              "transformations": [
+                {
+                  "path": "rotation_params_path",
+                  "type": "rotation",
+                },
+                {
+                  "translation": [
+                    5,
+                    10,
+                    15,
+                  ],
+                  "type": "translation",
+                },
+                {
+                  "path": "affine_params_path",
+                  "type": "affine",
+                },
+                {
+                  "scale": [
+                    2,
+                    2,
+                    2,
+                  ],
+                  "type": "scale",
+                },
+                {
+                  "mapAxis": [
+                    2,
+                    1,
+                    0,
+                  ],
+                  "type": "mapAxis",
+                },
+              ],
+              "type": "sequence",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        30,
+                        20,
+                        10,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/multiscales_transfor…' ('ImageSchema') 3`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "type": "identity",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/multiscales_transfor…' ('ImageSchema') 4`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        4,
+                        3,
+                        2,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        30,
+                        20,
+                        10,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/image/untyped_axes' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "angle",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "0",
+            },
+          ],
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/label/minimal' ('LabelSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "image-label": {
+        "colors": [
+          {
+            "label-value": 1,
+            "rgba": [
+              0,
+              0,
+              0,
+              0,
+            ],
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/label/minimal_properties' ('LabelSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "image-label": {
+        "colors": [
+          {
+            "label-value": 1,
+            "rgba": [
+              0,
+              0,
+              0,
+              0,
+            ],
+          },
+        ],
+        "properties": [
+          {
+            "label-value": 1,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/plate/minimal_acquisitions' ('PlateSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "plate": {
+        "acquisitions": [
+          {
+            "id": 0,
+          },
+        ],
+        "columns": [
+          {
+            "name": "A",
+          },
+        ],
+        "rows": [
+          {
+            "name": "1",
+          },
+        ],
+        "wells": [
+          {
+            "columnIndex": 0,
+            "path": "A/1",
+            "rowIndex": 0,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/plate/minimal_no_acquisiti…' ('PlateSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "plate": {
+        "columns": [
+          {
+            "name": "A",
+          },
+        ],
+        "rows": [
+          {
+            "name": "1",
+          },
+        ],
+        "wells": [
+          {
+            "columnIndex": 0,
+            "path": "A/1",
+            "rowIndex": 0,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/plate/non_alphanumeric_row' ('PlateSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "plate": {
+        "columns": [
+          {
+            "name": "A",
+          },
+        ],
+        "rows": [
+          {
+            "name": "A1",
+          },
+        ],
+        "wells": [
+          {
+            "columnIndex": 0,
+            "path": "A/A1",
+            "rowIndex": 0,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/scene/scene' ('SceneSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "scene": {
+        "coordinateSystems": [
+          {
+            "axes": [
+              {
+                "name": "c",
+                "type": "channel",
+              },
+              {
+                "name": "z",
+                "type": "space",
+                "unit": "micrometer",
+              },
+              {
+                "name": "y",
+                "type": "space",
+                "unit": "micrometer",
+              },
+              {
+                "name": "x",
+                "type": "space",
+                "unit": "micrometer",
+              },
+            ],
+            "name": "translated_x50",
+          },
+        ],
+        "coordinateTransformations": [
+          {
+            "input": {
+              "name": "rotated",
+              "path": "4995115_cropped_400_100_400_400_rot10.zarr",
+            },
+            "name": "translate_tile_to_stitched_position",
+            "output": {
+              "name": "translated_x50",
+            },
+            "translation": [
+              0,
+              0,
+              30.608878192215265,
+              11.21775638443053,
+            ],
+            "type": "translation",
+          },
+          {
+            "input": {
+              "name": "rotated",
+              "path": "4995115_cropped_700_700_400_400_rot45.zarr",
+            },
+            "name": "translate_tile_to_stitched_position",
+            "output": {
+              "name": "translated_x50",
+            },
+            "translation": [
+              0,
+              0,
+              91.8266345766458,
+              41.8266345766458,
+            ],
+            "type": "translation",
+          },
+          {
+            "input": {
+              "name": "translated_x50",
+            },
+            "name": "translate_tile_to_stitched_position",
+            "output": {
+              "name": "physical",
+              "path": "4995115_full.zarr",
+            },
+            "translation": [
+              0,
+              0,
+              0,
+              50,
+            ],
+            "type": "translation",
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/scene/tile_stitching' ('SceneSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "scene": {
+        "coordinateSystems": [
+          {
+            "axes": [
+              {
+                "discrete": false,
+                "name": "x",
+                "type": "space",
+                "unit": "micrometer",
+              },
+              {
+                "discrete": false,
+                "name": "y",
+                "type": "space",
+                "unit": "micrometer",
+              },
+            ],
+            "name": "world",
+          },
+        ],
+        "coordinateTransformations": [
+          {
+            "input": {
+              "name": "physical",
+              "path": "tile_0",
+            },
+            "name": "tile_0_mm to world",
+            "output": {
+              "name": "world",
+            },
+            "translation": [
+              0,
+              0,
+            ],
+            "type": "translation",
+          },
+          {
+            "input": {
+              "name": "physical",
+              "path": "tile_1",
+            },
+            "name": "tile_1_mm to world",
+            "output": {
+              "name": "world",
+            },
+            "translation": [
+              0,
+              348,
+            ],
+            "type": "translation",
+          },
+          {
+            "input": {
+              "name": "physical",
+              "path": "tile_2",
+            },
+            "name": "tile_2_mm to world",
+            "output": {
+              "name": "world",
+            },
+            "translation": [
+              276,
+              0,
+            ],
+            "type": "translation",
+          },
+          {
+            "input": {
+              "name": "physical",
+              "path": "tile_3",
+            },
+            "name": "tile_3_mm to world",
+            "output": {
+              "name": "world",
+            },
+            "translation": [
+              276,
+              348,
+            ],
+            "type": "translation",
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/affine' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "sheared",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "affine": [
+                [
+                  3,
+                  0.4,
+                  30,
+                ],
+                [
+                  0.3,
+                  2,
+                  20,
+                ],
+              ],
+              "input": {
+                "name": "physical",
+              },
+              "name": "physical-to-sheared",
+              "output": {
+                "name": "sheared",
+              },
+              "type": "affine",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "name": "scale0_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        0,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "name": "scale1_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        2,
+                        2,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0.7071,
+                        0.7071,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s1",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s2",
+                  },
+                  "name": "scale2_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        4,
+                        4,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        2.1213,
+                        2.1213,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s2",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/affineParams' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "sheared",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "name": "shearing-transform",
+              "output": {
+                "name": "sheared",
+              },
+              "path": "affineParams",
+              "type": "affine",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "array-to-physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    0.5,
+                    0.5,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/byDimension' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": true,
+                  "name": "dim_0",
+                  "type": "array",
+                },
+                {
+                  "discrete": true,
+                  "name": "dim_1",
+                  "type": "array",
+                },
+              ],
+              "name": "array_coordinates",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "array_coordinates",
+              },
+              "name": "transform-name",
+              "output": {
+                "name": "physical",
+              },
+              "transformations": [
+                {
+                  "inputAxes": [
+                    0,
+                  ],
+                  "outputAxes": [
+                    0,
+                  ],
+                  "transformation": {
+                    "scale": [
+                      2,
+                    ],
+                    "type": "scale",
+                  },
+                },
+                {
+                  "inputAxes": [
+                    1,
+                  ],
+                  "outputAxes": [
+                    1,
+                  ],
+                  "transformation": {
+                    "translation": [
+                      -10,
+                    ],
+                    "type": "translation",
+                  },
+                },
+              ],
+              "type": "byDimension",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "array_coordinates",
+                  },
+                  "type": "identity",
+                },
+              ],
+              "path": "s0",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/identity' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "type": "identity",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/mapAxis' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "sheared",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "mapAxis": [
+                1,
+                0,
+              ],
+              "name": "physical-to-sheared",
+              "output": {
+                "name": "sheared",
+              },
+              "type": "mapAxis",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "name": "scale0_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        0,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "name": "scale1_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        2,
+                        2,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0.7071,
+                        0.7071,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s1",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s2",
+                  },
+                  "name": "scale2_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        4,
+                        4,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        2.1213,
+                        2.1213,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s2",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/projectAxis' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": true,
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "world",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "createdOutputs": [
+                0,
+                1,
+              ],
+              "input": {
+                "name": "physical",
+              },
+              "name": "physical-to-world",
+              "output": {
+                "name": "world",
+              },
+              "type": "projectAxis",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "name": "scale0_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        0,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "name": "scale1_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        2,
+                        2,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0.7071,
+                        0.7071,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s1",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s2",
+                  },
+                  "name": "scale2_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        4,
+                        4,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        2.1213,
+                        2.1213,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s2",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/projectAxis2' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "world",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": true,
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "createdOutputs": [
+                0,
+              ],
+              "droppedInputs": [
+                0,
+              ],
+              "input": {
+                "name": "physical",
+              },
+              "name": "physical-to-world",
+              "output": {
+                "name": "world",
+              },
+              "type": "projectAxis",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "name": "scale0_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        1,
+                        1,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        0,
+                        0,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "name": "scale1_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        2,
+                        2,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        0.7071,
+                        0.7071,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s1",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s2",
+                  },
+                  "name": "scale2_to_physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "transformations": [
+                    {
+                      "scale": [
+                        1,
+                        4,
+                        4,
+                      ],
+                      "type": "scale",
+                    },
+                    {
+                      "translation": [
+                        0,
+                        2.1213,
+                        2.1213,
+                      ],
+                      "type": "translation",
+                    },
+                  ],
+                  "type": "sequence",
+                },
+              ],
+              "path": "s2",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/rotation' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "rotated",
+            },
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "name": "rotation",
+              "output": {
+                "name": "rotated",
+              },
+              "rotation": [
+                [
+                  0,
+                  1,
+                ],
+                [
+                  -1,
+                  0,
+                ],
+              ],
+              "type": "rotation",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "array to physical",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/transforms/scale' ('ImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "discrete": false,
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "discrete": false,
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "array",
+                  },
+                  "name": "transform-name",
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    3,
+                    2,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "array",
+            },
+          ],
+          "name": "multiscales",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/well/minimal_acquisitions' ('WellSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "version": "0.6",
+      "well": {
+        "images": [
+          {
+            "acquisition": 1,
+            "path": "0",
+          },
+        ],
+      },
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/well/minimal_no_acquisition' ('WellSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "version": "0.6",
+      "well": {
+        "images": [
+          {
+            "path": "0",
+          },
+        ],
+      },
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'spec/valid/well/minimal_path_special_…' ('WellSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "version": "0.6",
+      "well": {
+        "images": [
+          {
+            "path": "0_a-b.image",
+          },
+        ],
+      },
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/invalid/label/no_colors' ('StrictLabelSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "image-label",
+      "colors"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/invalid/plate/missing_acquisit…' ('StrictPlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "maximumfieldcount"
+    ],
+    "message": "Required"
+  },
+  {
+    "received": "0.62",
+    "code": "invalid_enum_value",
+    "options": [
+      "0.6",
+      "0.6rc0"
+    ],
+    "path": [
+      "ome",
+      "version"
+    ],
+    "message": "Invalid enum value. Expected '0.6' | '0.6rc0', received '0.62'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/invalid/plate/missing_acquisit…' ('StrictPlateSchema') 2`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "acquisitions",
+      0,
+      "name"
+    ],
+    "message": "Required"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/invalid/plate/missing_name' ('StrictPlateSchema') 1`] = `
+{
+  "error": [ZodError: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "ome",
+      "plate",
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "received": "0.62",
+    "code": "invalid_enum_value",
+    "options": [
+      "0.6",
+      "0.6rc0"
+    ],
+    "path": [
+      "ome",
+      "version"
+    ],
+    "message": "Invalid enum value. Expected '0.6' | '0.6rc0', received '0.62'"
+  }
+]],
+  "success": false,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/image/image' ('StrictImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s0",
+            },
+          ],
+          "metadata": {
+            "key": "value",
+          },
+          "name": "simple_image",
+          "type": "foo",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/image/image_metadata' ('StrictImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "path/to/0",
+                  },
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "path/to/0",
+            },
+          ],
+          "metadata": {
+            "args": [
+              "true",
+              "false",
+            ],
+            "kwargs": {
+              "multichannel": true,
+            },
+            "method": "skimage.transform.pyramid_gaussian",
+            "version": "0.16.1",
+          },
+          "name": "example",
+          "type": "gaussian",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/image/image_omero' ('StrictImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "t",
+                  "type": "time",
+                },
+                {
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "world",
+            },
+            {
+              "axes": [
+                {
+                  "name": "t",
+                  "type": "time",
+                },
+                {
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "output": {
+                "name": "world",
+              },
+              "translation": [
+                0,
+                9,
+                0.5,
+                25.74,
+                21.58,
+              ],
+              "type": "translation",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    0.5,
+                    0.13,
+                    0.13,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    1,
+                    0.26,
+                    0.26,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s1",
+            },
+          ],
+          "metadata": {
+            "key": "value",
+          },
+          "name": "image_with_omero_metadata",
+          "type": "foo",
+        },
+      ],
+      "omero": {
+        "channels": [
+          {
+            "active": true,
+            "color": "00FF00",
+            "family": "linear",
+            "label": "FITC",
+            "window": {
+              "end": 813,
+              "max": 870,
+              "min": 102,
+              "start": 82,
+            },
+          },
+          {
+            "active": true,
+            "color": "FF0000",
+            "family": "linear",
+            "label": "RD-TR-PE",
+            "window": {
+              "end": 815,
+              "max": 441,
+              "min": 129,
+              "start": 78,
+            },
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/image/multiscales_example' ('StrictImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "t",
+                  "type": "time",
+                  "unit": "millisecond",
+                },
+                {
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "world",
+            },
+            {
+              "axes": [
+                {
+                  "name": "t",
+                  "type": "time",
+                  "unit": "millisecond",
+                },
+                {
+                  "name": "c",
+                  "type": "channel",
+                },
+                {
+                  "name": "z",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "intrinsic",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "world",
+              },
+              "output": {
+                "name": "intrinsic",
+              },
+              "scale": [
+                0.1,
+                1,
+                1,
+                1,
+                1,
+              ],
+              "type": "scale",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    0.5,
+                    0.5,
+                    0.5,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s0",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s1",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "1",
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s2",
+                  },
+                  "output": {
+                    "name": "intrinsic",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                    2,
+                    2,
+                    2,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s2",
+            },
+          ],
+          "metadata": {
+            "args": "[true]",
+            "description": "the fields in metadata depend on the downscaling implementation. Here, the parameters passed to the skimage function are given",
+            "kwargs": {
+              "multichannel": true,
+            },
+            "method": "skimage.transform.pyramid_gaussian",
+            "version": "0.16.1",
+          },
+          "name": "example",
+          "type": "gaussian",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/image/multiscales_transf…' ('StrictImageSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "multiscales": [
+        {
+          "coordinateSystems": [
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "world",
+            },
+            {
+              "axes": [
+                {
+                  "name": "y",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+                {
+                  "name": "x",
+                  "type": "space",
+                  "unit": "micrometer",
+                },
+              ],
+              "name": "physical",
+            },
+          ],
+          "coordinateTransformations": [
+            {
+              "input": {
+                "name": "physical",
+              },
+              "output": {
+                "name": "world",
+              },
+              "scale": [
+                10,
+                10,
+              ],
+              "type": "scale",
+            },
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "input": {
+                    "path": "s0",
+                  },
+                  "output": {
+                    "name": "physical",
+                  },
+                  "scale": [
+                    1,
+                    1,
+                  ],
+                  "type": "scale",
+                },
+              ],
+              "path": "s0",
+            },
+          ],
+          "metadata": {
+            "key": "value",
+          },
+          "name": "image_with_coordinateTransformations",
+          "type": "foo",
+        },
+      ],
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/plate/strict_acquisitions' ('StrictPlateSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "plate": {
+        "acquisitions": [
+          {
+            "id": 0,
+            "maximumfieldcount": 1,
+            "name": "0",
+          },
+        ],
+        "columns": [
+          {
+            "name": "A",
+          },
+        ],
+        "name": "test plate",
+        "rows": [
+          {
+            "name": "1",
+          },
+        ],
+        "wells": [
+          {
+            "columnIndex": 0,
+            "path": "A/1",
+            "rowIndex": 0,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/plate/strict_no_acquisit…' ('StrictPlateSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "plate": {
+        "columns": [
+          {
+            "name": "A",
+          },
+        ],
+        "name": "test plate",
+        "rows": [
+          {
+            "name": "1",
+          },
+        ],
+        "wells": [
+          {
+            "columnIndex": 0,
+            "path": "A/1",
+            "rowIndex": 0,
+          },
+        ],
+      },
+      "version": "0.6",
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/well/strict_acquisitions' ('StrictWellSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "version": "0.6",
+      "well": {
+        "images": [
+          {
+            "acquisition": 0,
+            "path": "0",
+          },
+        ],
+      },
+    },
+  },
+  "success": true,
+}
+`;
+
+exports[`ngff-spec 0.6 test suite (tests/attributes) > 'strict/valid/well/strict_no_acquisiti…' ('StrictWellSchema') 1`] = `
+{
+  "data": {
+    "ome": {
+      "version": "0.6",
+      "well": {
+        "images": [
+          {
+            "path": "0",
+          },
+        ],
+      },
+    },
+  },
+  "success": true,
+}
+`;
